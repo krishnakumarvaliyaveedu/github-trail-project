@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Test Report – Ballpoint Pen</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f9f9f9;
+      color: #333;
+    }
+    h1, h2, h3 {
+      color: #004080;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-bottom: 30px;
+    }
+    table, th, td {
+      border: 1px solid #aaa;
+    }
+    th, td {
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background: #e6f0ff;
+    }
+    .section {
+      background: #fff;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 6px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Test Report – Ballpoint Pen</h1>
+
+  <div class="section">
+    <h2>1. Objective</h2>
+    <p>To verify the functionality, usability, durability, and quality of the pen under different conditions.</p>
+  </div>
+
+  <div class="section">
+    <h2>2. Test Scenarios & Test Cases</h2>
+
+    <h3>✅ Positive Test Cases</h3>
+    <table>
+      <tr>
+        <th>Test Case ID</th>
+        <th>Test Scenario</th>
+        <th>Steps</th>
+        <th>Expected Result</th>
+        <th>Status</th>
+      </tr>
+      <tr>
+        <td>TC-01</td>
+        <td>Ink flow test</td>
+        <td>Write continuously on paper</td>
+        <td>Ink flows smoothly without interruption</td>
+        <td>Pass/Fail</td>
+      </tr>
+      <tr>
+        <td>TC-02</td>
+        <td>Cap fit test</td>
+        <td>Close and open the cap</td>
+        <td>Cap fits tightly and opens easily</td>
+        <td>Pass/Fail</td>
+      </tr>
+      <tr>
+        <td>TC-03</td>
+        <td>Comfort test</td>
+        <td>Write for 2 pages continuously</td>
+        <td>Grip is comfortable, no pain</td>
+        <td>Pass/Fail</td>
+      </tr>
+      <tr>
+        <td>TC-04</td>
+        <td>Smudge resistance</td>
+        <td>Write and immediately rub finger across</td>
+        <td>No smudging on paper</td>
+        <td>Pass/Fail</td>
+      </tr>
+      <tr>
+        <td>TC-05</td>
+        <td>Drop test</td>
+        <td>Drop pen from table height (0.75m)</td>
+        <td>Pen remains intact, still writes</td>
+        <td>Pass/Fail</td>
+      </tr>
+      <tr>
+        <td>TC-06</td>
+        <td>Ink visibility</td>
+        <td>Write on white paper</td>
+        <td>Ink is clear and visible</td>
+        <td>Pass/Fail</td>
+      </tr>
+      <tr>
+        <td>TC-07</td>
+        <td>Longevity test</td>
+        <td>Write until ink is exhausted</td>
+        <td>Ink lasts for specified page length (e.g., 500m writing length)</td>
+        <td>Pass/Fail</td>
+      </tr>
+    </table>
+
+    <h3>❌ Negative Test Cases</h3>
+    <table>
+      <tr>
+        <th>Test Case ID</th>
+        <th>Test Scenario</th>
+        <th>Steps</th>
+        <th>Expected Result</th>
+        <th>Status</th>
+      </tr>
+      <tr>
+        <td>TC-08</td>
+        <td>Write on oily surface</td>
+        <td>Try writing on oily/greasy paper</td>
+        <td>Ink should not flow properly (expected limitation)</td>
+        <td>Pass/Fail</td>
+      </tr>
+      <tr>
+        <td>TC-09</td>
+        <td>Extreme heat exposure</td>
+        <td>Keep pen under sunlight (50°C) for 2 hrs</td>
+        <td>Ink may dry slightly but should not leak</td>
+        <td>Pass/Fail</td>
+      </tr>
+      <tr>
+        <td>TC-10</td>
+        <td>Extreme cold exposure</td>
+        <td>Keep pen in freezer (-10°C) for 1 hr</td>
+        <td>Ink may thicken, writing should restart after warming</td>
+        <td>Pass/Fail</td>
+      </tr>
+      <tr>
+        <td>TC-11</td>
+        <td>Overpressure test</td>
+        <td>Press pen hard while writing</td>
+        <td>Nib should not break/bend</td>
+        <td>Pass/Fail</td>
+      </tr>
+      <tr>
+        <td>TC-12</td>
+        <td>Wrong surface test</td>
+        <td>Try writing on glass/metal</td>
+        <td>Pen should not write (expected limitation)</td>
+        <td>Pass/Fail</td>
+      </tr>
+      <tr>
+        <td>TC-13</td>
+        <td>Cap left open</td>
+        <td>Leave pen uncapped for 24 hrs</td>
+        <td>Ink may dry slightly but should restart after scribbling</td>
+        <td>Pass/Fail</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>3. Expected Output Summary</h2>
+    <ul>
+      <li>Pen should write smoothly on standard paper.</li>
+      <li>Should withstand minor drops without damage.</li>
+      <li>Comfortable for long writing sessions.</li>
+      <li>Ink should not smudge easily.</li>
+      <li>Should fail gracefully on non-paper or extreme conditions.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>4. Conclusion</h2>
+    <p>The pen should meet usability, durability, and quality expectations under normal use cases. Negative test cases help ensure product reliability in non-ideal conditions.</p>
+  </div>
+
+</body>
+</html>
